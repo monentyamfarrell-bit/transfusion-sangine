@@ -11,7 +11,9 @@ form{
     left: 7cm;
 }
 body{
-    background: url(fofo.jpg);
+    background: url('fofo.jpg'); 
+    background-repeat: no-repeat ;
+    background-size: cover;
 }
 input{
     background-color: rgb(6, 232, 240);
