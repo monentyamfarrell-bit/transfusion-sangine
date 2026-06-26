@@ -1,0 +1,21 @@
+form{
+    border: 20px solid rgb(201, 221, 16);
+    background-color: rgb(1, 36, 235);
+    border-radius: 1000px;
+    position: absolute;
+    padding-bottom: 1cm;
+    padding-top: 1cm;
+    padding-left: 1cm;
+    padding-right: 1cm;
+    top: 5cm;
+    left: 7cm;
+}
+body{
+    background: url(fofo.jpg);
+}
+input{
+    background-color: rgb(6, 232, 240);
+    border-radius: 500px;
+    border: 6px solid rgb(243, 3, 3);
+    text-align: center;
+}
